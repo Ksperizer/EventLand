@@ -1,6 +1,5 @@
 /*
  * C'est ce code qui fait avancer ton personnage sur le grand écran.
- * (Shown as is to visitors by the code station: keep it short and readable.)
  */
 
 /** À vitesse = 1, le personnage avance de 44 pixels chaque seconde. */

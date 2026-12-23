@@ -6,6 +6,6 @@ export default defineConfig({
   build: {
     outDir: '../dist',
     emptyOutDir: true,
-    rollupOptions: { input: { ecran: resolve(import.meta.dirname, 'interfaces/ecran/index.html') } },
+    rollupOptions: { input: { ecran: resolve(import.meta.dirname, 'interfaces/ecran/index.html'), poste: resolve(import.meta.dirname, 'interfaces/poste/index.html') } },
   },
 });

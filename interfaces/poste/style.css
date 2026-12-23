@@ -1,0 +1,39 @@
+body { padding: 2rem; font-size: 1.25rem; }
+h1 { margin-bottom: 1rem; }
+#key-view, #home-view { display: flex; flex-direction: column; align-items: center; gap: 1.5rem; margin-top: 10vh; }
+#code-form { display: flex; gap: 1rem; align-items: end; }
+label { display: flex; flex-direction: column; gap: 0.5rem; }
+input { font: inherit; font-size: 2rem; padding: 0.5rem; width: 12rem; text-align: center; }
+#code { text-transform: uppercase; letter-spacing: 0.3em; }
+button {
+  font: inherit; font-weight: 700; padding: 0.7rem 1.4rem; margin: 0.25rem; cursor: pointer;
+  color: var(--dark); background: var(--accent); border: 2px solid var(--accent); border-radius: 0.5rem;
+}
+button.secondary, fieldset button { color: var(--light); background: transparent; }
+fieldset { border: 0; padding: 0; margin-bottom: 1rem; }
+fieldset button[aria-pressed="true"] { color: var(--dark); background: var(--highlight); border-color: var(--highlight); }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+canvas { width: 100%; border: 2px solid var(--ground); border-radius: 0.5rem; }
+header { display: flex; justify-content: space-between; align-items: baseline; }
+#own-code { font-size: 2.5rem; letter-spacing: 0.2em; color: var(--highlight); }
+#invite { color: var(--highlight); font-size: 1.6rem; margin-bottom: 0.5rem; }
+.editor { display: flex; background: var(--ground); border-radius: 0.5rem; font: 1.8rem/1.6 monospace; }
+#numbers { font: inherit; padding: 1rem 0.75rem; text-align: right; opacity: 0.5; }
+.code { position: relative; flex: 1; }
+textarea {
+  position: relative; display: block; width: 100%; height: calc(8 * 1.6em + 2rem); padding: 1rem; resize: none;
+  font: inherit; color: var(--light); background: transparent; border: 0; overflow: auto;
+}
+#speed-line {
+  position: absolute; left: 0; right: 0; height: 1.6em; top: calc(1rem + var(--speed-line, 0) * 1.6em);
+  background: var(--highlight); opacity: 0.18;
+}
+#feedback { list-style: none; padding: 0; min-height: 4rem; margin: 0.75rem 0; }
+#feedback[data-kind="error"], #feedback[data-kind="offline"] { color: var(--highlight); }
+#feedback[data-kind="notice"] { color: var(--accent); }
+#source { font: 0.9rem/1.4 monospace; white-space: pre-wrap; background: var(--ground); padding: 1rem; }
+#notice, #warning {
+  position: fixed; left: 50%; translate: -50%; bottom: 1.5rem; padding: 1rem 2rem; border-radius: 0.5rem;
+  color: var(--dark); background: var(--highlight); font-weight: 700;
+}
+#warning { bottom: 6rem; }

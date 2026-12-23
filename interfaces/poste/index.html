@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Poste de code</title>
+  </head>
+  <body>
+    <form id="key-view" hidden>
+      <h1>Ouvrir le poste</h1>
+      <label>Clé du poste <input id="key" type="password" autocomplete="off" required /></label>
+      <button>Ouvrir</button>
+      <p id="key-error" role="alert"></p>
+    </form>
+
+    <section id="home-view" hidden>
+      <h1>Code ton personnage</h1>
+      <form id="code-form">
+        <label>Ton code à 4 caractères <input id="code" maxlength="8" autocomplete="off" spellcheck="false" required /></label>
+        <button>C’est parti</button>
+      </form>
+      <button id="new" type="button" class="secondary">Créer un personnage ici</button>
+    </section>
+
+    <section id="create-view" hidden>
+      <h1>Compose ton personnage</h1>
+      <div class="columns">
+        <div>
+          <fieldset id="couleur"><legend>Couleur</legend></fieldset>
+          <fieldset id="accessoire"><legend>Accessoire</legend></fieldset>
+          <fieldset id="mouvement"><legend>Façon de bouger</legend></fieldset>
+          <p><strong id="nickname"></strong> <button id="reroll" type="button" class="secondary">Un autre nom</button></p>
+          <button id="send" type="button">Envoyer sur le grand écran</button>
+          <button id="back" type="button" class="secondary">Retour</button>
+        </div>
+        <canvas id="create-preview" width="800" height="600"></canvas>
+      </div>
+    </section>
+
+    <section id="edit-view" hidden>
+      <header>
+        <h1 id="name"></h1>
+        <p>Ton code : <strong id="own-code"></strong></p>
+      </header>
+      <div class="columns">
+        <div>
+          <p id="invite"></p>
+          <div class="editor">
+            <pre id="numbers" aria-hidden="true"></pre>
+            <div class="code">
+              <div id="speed-line"></div>
+              <textarea id="program" wrap="off" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Programme du personnage"></textarea>
+            </div>
+          </div>
+          <ul id="feedback" aria-live="polite"></ul>
+          <button id="undo" type="button" class="secondary">Annuler ma modification</button>
+          <button id="next" type="button">Suivant</button>
+          <button id="reveal" type="button" class="secondary" aria-expanded="false">Voir ce qui se cache derrière</button>
+        </div>
+        <div>
+          <canvas id="edit-preview" width="800" height="600"></canvas>
+          <div id="behind" hidden>
+            <p>Voici le vrai code de ce jeu : à chaque image, il déplace ton personnage d’un pas proportionnel à sa vitesse.</p>
+            <pre id="source"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <p id="notice" role="status" hidden></p>
+    <p id="warning" role="alert" hidden></p>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
