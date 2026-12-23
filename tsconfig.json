@@ -15,5 +15,5 @@
     "noEmit": true,
     "skipLibCheck": true
   },
-  "include": ["partage", "serveur", "interfaces", "tests", "scripts", "*.config.ts"]
+  "include": ["partage", "serveur", "interfaces", "tests", "*.config.ts"]
 }

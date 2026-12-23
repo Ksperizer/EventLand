@@ -12,7 +12,8 @@
     "check": "npm run types && npm test && npm run duplication",
     "serveur": "node --env-file-if-exists=.env serveur/main.ts",
     "build": "vite build",
-    "parcours": "npm run build && playwright test --trace off"
+    "parcours": "npm run build && playwright test --trace off",
+    "stand": "vite build && MODE=local node --env-file-if-exists=.env serveur/main.ts"
   },
   "dependencies": {
     "ws": "^8.23.4",
