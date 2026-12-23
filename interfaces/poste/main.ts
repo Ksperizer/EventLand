@@ -183,6 +183,7 @@ element('reveal').addEventListener('click', () => {
 function askKey(error: string): void {
   sessionStorage.removeItem(KEY_STORAGE);
   element('key-error').textContent = error;
+  element<HTMLInputElement>('key').value = '';
   show('key-view');
   element('key').focus();
 }
