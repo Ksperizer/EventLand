@@ -8,7 +8,7 @@ export default defineConfig({
       provider: 'v8',
       // Business logic only: DOM and Canvas adapters are exercised by the Playwright suite.
       include: ['partage/**/*.ts', 'serveur/**/*.ts', 'interfaces/**/*.ts'],
-      exclude: ['**/*.test.ts', '**/*.dom.ts', '**/main.ts', 'partage/protocole/messages.ts'],
+      exclude: ['**/*.test.ts', '**/*.dom.ts', '**/main.ts'],
       thresholds: { lines: 90, functions: 90, branches: 90, statements: 90 },
     },
   },
