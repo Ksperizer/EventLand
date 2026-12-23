@@ -56,6 +56,7 @@ test('the station refuses a wrong key', async ({ page }) => {
   await page.getByLabel('Clé du poste').fill('mauvaise');
   await page.getByRole('button', { name: 'Ouvrir' }).click();
   await expect(page.getByRole('alert').filter({ hasText: 'Clé incorrecte' })).toBeVisible();
+  await expect(page.getByLabel('Clé du poste')).toHaveValue('');
 });
 
 test('the station returns home after a minute without anyone', async ({ page }) => {
