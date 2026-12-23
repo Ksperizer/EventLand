@@ -1,0 +1,4 @@
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; }
+body { background: var(--dark); color: var(--light); font-family: var(--font); }
+[hidden] { display: none !important; }
