@@ -1,0 +1,7 @@
+{
+  "path": ["."],
+  "ignore": ["**/node_modules/**", "**/dist/**", "**/coverage/**"],
+  "format": ["typescript", "css"],
+  "threshold": 5,
+  "reporters": ["console"]
+}
